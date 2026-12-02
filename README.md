@@ -15,7 +15,7 @@ By day I'm a Forward Deployed Engineer at VESSL AI, building agent platforms end
 - 📫 **Reach me** on [LinkedIn](https://www.linkedin.com/in/coldzero)
 
 <!-- AUTO-UPDATE:SHIPPING:START -->
-🔨 **Recent pushes:** [nexus](https://github.com/coldzero94/nexus) `2026-11-30` · [co-impact](https://github.com/coldzero94/co-impact) `2026-11-20` · [colight](https://github.com/coldzero94/colight) `2026-11-16`
+🔨 **Recent pushes:** [colight](https://github.com/coldzero94/colight) `2026-12-02` · [nexus](https://github.com/coldzero94/nexus) `2026-11-30` · [co-impact](https://github.com/coldzero94/co-impact) `2026-11-20`
 <!-- AUTO-UPDATE:SHIPPING:END -->
 
 ## Selected work
